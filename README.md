@@ -156,7 +156,7 @@ Log how a session went and the plan responds &mdash; quietly, in the background,
     </td>
     <td width="50%" valign="top">
       <b>Protects your fingers</b><br/>
-      Flag a tweak and it dials back max-intensity finger work until you're ready to load again.
+      Fingers tender? Switch on Protect Fingers and it eases the whole plan off max-intensity finger work.
     </td>
   </tr>
   <tr>
